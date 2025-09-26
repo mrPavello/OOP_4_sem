@@ -1,0 +1,378 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\viewmodels\\adminviewmodels\\editbookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\viewmodels\\adminviewmodels\\editbookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\adminviews\\editbookview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\adminviews\\editbookview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\resources\\styles\\commonstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\resources\\styles\\commonstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\readerviews\\addbookview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\readerviews\\addbookview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\readerviews\\profilereaderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\readerviews\\profilereaderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\adminviews\\statisticspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\adminviews\\statisticspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\adminviews\\userspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\adminviews\\userspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\readerviews\\bookdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\readerviews\\bookdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\resources\\localization\\languages\\lang.en-us.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\resources\\localization\\languages\\lang.en-us.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\readerviews\\bookreadingmodeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\readerviews\\bookreadingmodeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\resources\\styles\\themes\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\resources\\styles\\themes\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\adminviews\\addnewpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\adminviews\\addnewpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\authviews\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\authviews\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\authviews\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\authviews\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\resources\\localization\\languages\\lang.ru-ru.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\resources\\localization\\languages\\lang.ru-ru.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\authviews\\authview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\authviews\\authview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\adminviews\\requestspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\adminviews\\requestspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\adminviews\\adminview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\adminviews\\adminview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\readerviews\\bookshelfreaderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\readerviews\\bookshelfreaderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\readerviews\\mainreaderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\readerviews\\mainreaderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|e:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u0442\u043F\u0438\u0441\u043F\\\u043B\u0430\u0431\u0430 4-5\\e-library\\e-library\\views\\readerviews\\readerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFB56030-4B1E-4197-9451-8A0F26CB8E1D}|e-Library\\e-Library.csproj|solutionrelative:e-library\\views\\readerviews\\readerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 194,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 145,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditBookViewModel.cs",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\ViewModels\\AdminViewModels\\EditBookViewModel.cs",
+              "RelativeDocumentMoniker": "e-Library\\ViewModels\\AdminViewModels\\EditBookViewModel.cs",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\ViewModels\\AdminViewModels\\EditBookViewModel.cs",
+              "RelativeToolTip": "e-Library\\ViewModels\\AdminViewModels\\EditBookViewModel.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAAPgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T21:52:17.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Lang.en-US.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Resources\\Localization\\Languages\\Lang.en-US.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Resources\\Localization\\Languages\\Lang.en-US.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Resources\\Localization\\Languages\\Lang.en-US.xaml",
+              "RelativeToolTip": "e-Library\\Resources\\Localization\\Languages\\Lang.en-US.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-05T18:11:59.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Lang.ru-RU.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Resources\\Localization\\Languages\\Lang.ru-RU.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Resources\\Localization\\Languages\\Lang.ru-RU.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Resources\\Localization\\Languages\\Lang.ru-RU.xaml",
+              "RelativeToolTip": "e-Library\\Resources\\Localization\\Languages\\Lang.ru-RU.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-05T18:11:49.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookReadingModeView.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\BookReadingModeView.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\ReaderViews\\BookReadingModeView.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\BookReadingModeView.xaml",
+              "RelativeToolTip": "e-Library\\Views\\ReaderViews\\BookReadingModeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-04T20:43:59.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CommonStyles.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Resources\\Styles\\CommonStyles.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Resources\\Styles\\CommonStyles.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Resources\\Styles\\CommonStyles.xaml",
+              "RelativeToolTip": "e-Library\\Resources\\Styles\\CommonStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-04T10:50:21.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LightTheme.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Resources\\Styles\\Themes\\LightTheme.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Resources\\Styles\\Themes\\LightTheme.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Resources\\Styles\\Themes\\LightTheme.xaml",
+              "RelativeToolTip": "e-Library\\Resources\\Styles\\Themes\\LightTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-04T10:43:37.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminView.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AdminViews\\AdminView.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\AdminViews\\AdminView.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AdminViews\\AdminView.xaml",
+              "RelativeToolTip": "e-Library\\Views\\AdminViews\\AdminView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-04T09:55:01.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\App.xaml",
+              "RelativeDocumentMoniker": "e-Library\\App.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\App.xaml",
+              "RelativeToolTip": "e-Library\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-04T09:37:07.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddBookView.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\AddBookView.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\ReaderViews\\AddBookView.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\AddBookView.xaml",
+              "RelativeToolTip": "e-Library\\Views\\ReaderViews\\AddBookView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-02T19:08:10.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddNewPage.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AdminViews\\AddNewPage.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\AdminViews\\AddNewPage.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AdminViews\\AddNewPage.xaml",
+              "RelativeToolTip": "e-Library\\Views\\AdminViews\\AddNewPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:42:43.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditBookView.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AdminViews\\EditBookView.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\AdminViews\\EditBookView.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AdminViews\\EditBookView.xaml",
+              "RelativeToolTip": "e-Library\\Views\\AdminViews\\EditBookView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:42:00.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RequestsPage.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AdminViews\\RequestsPage.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\AdminViews\\RequestsPage.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AdminViews\\RequestsPage.xaml",
+              "RelativeToolTip": "e-Library\\Views\\AdminViews\\RequestsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:41:50.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StatisticsPage.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AdminViews\\StatisticsPage.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\AdminViews\\StatisticsPage.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AdminViews\\StatisticsPage.xaml",
+              "RelativeToolTip": "e-Library\\Views\\AdminViews\\StatisticsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:41:44.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersPage.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AdminViews\\UsersPage.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\AdminViews\\UsersPage.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AdminViews\\UsersPage.xaml",
+              "RelativeToolTip": "e-Library\\Views\\AdminViews\\UsersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:41:10.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthView.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AuthViews\\AuthView.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\AuthViews\\AuthView.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AuthViews\\AuthView.xaml",
+              "RelativeToolTip": "e-Library\\Views\\AuthViews\\AuthView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:40:23.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookDetailPage.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\BookDetailPage.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\ReaderViews\\BookDetailPage.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\BookDetailPage.xaml",
+              "RelativeToolTip": "e-Library\\Views\\ReaderViews\\BookDetailPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:40:23.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BookshelfReaderPage.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\BookshelfReaderPage.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\ReaderViews\\BookshelfReaderPage.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\BookshelfReaderPage.xaml",
+              "RelativeToolTip": "e-Library\\Views\\ReaderViews\\BookshelfReaderPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:40:22.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainReaderPage.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\MainReaderPage.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\ReaderViews\\MainReaderPage.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\MainReaderPage.xaml",
+              "RelativeToolTip": "e-Library\\Views\\ReaderViews\\MainReaderPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:40:21.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProfileReaderPage.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\ProfileReaderPage.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\ReaderViews\\ProfileReaderPage.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\ProfileReaderPage.xaml",
+              "RelativeToolTip": "e-Library\\Views\\ReaderViews\\ProfileReaderPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:40:19.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ReaderView.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\ReaderView.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\ReaderViews\\ReaderView.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\ReaderViews\\ReaderView.xaml",
+              "RelativeToolTip": "e-Library\\Views\\ReaderViews\\ReaderView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:40:16.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AuthViews\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\AuthViews\\LoginPage.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AuthViews\\LoginPage.xaml",
+              "RelativeToolTip": "e-Library\\Views\\AuthViews\\LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:40:08.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AuthViews\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "e-Library\\Views\\AuthViews\\RegisterPage.xaml",
+              "ToolTip": "E:\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u0422\u041F\u0438\u0421\u041F\\\u041B\u0430\u0431\u0430 4-5\\e-Library\\e-Library\\Views\\AuthViews\\RegisterPage.xaml",
+              "RelativeToolTip": "e-Library\\Views\\AuthViews\\RegisterPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T18:40:00.883Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 170,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

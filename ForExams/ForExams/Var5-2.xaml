@@ -1,0 +1,116 @@
+﻿<Window x:Class="ForExams.Var5_2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ForExams"
+        mc:Ignorable="d"
+        Title="Var5_2" Height="450" Width="800">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Grid.Row="0" Text="📊 Счетчик символов и слов" 
+                   FontSize="24" FontWeight="Bold" Foreground="DarkBlue"
+                   HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+        <!-- Поле ввода текста -->
+        <GroupBox Grid.Row="1" Header="Введите текст:" Margin="0,0,0,10">
+            <TextBox x:Name="InputTextBox" 
+                    TextChanged="InputTextBox_TextChanged"
+                    TextWrapping="Wrap" 
+                    AcceptsReturn="True"
+                    VerticalScrollBarVisibility="Auto"
+                    HorizontalScrollBarVisibility="Auto"
+                    FontSize="14"
+                    Padding="10"
+                    VerticalAlignment="Stretch"/>
+        </GroupBox>
+
+        <!-- Статистика в реальном времени -->
+        <GroupBox Grid.Row="2" Header="📈 Статистика в реальном времени" Margin="0,0,0,10">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Символы -->
+                <Border Grid.Column="0" Background="LightCyan" CornerRadius="5" Margin="5">
+                    <StackPanel Orientation="Vertical" HorizontalAlignment="Center" Margin="10">
+                        <TextBlock Text="🔤 Символов" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <TextBlock x:Name="TotalCharsText" Text="0" FontSize="24" FontWeight="Bold" 
+                                  Foreground="DarkBlue" HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Слова -->
+                <Border Grid.Column="1" Background="LightGreen" CornerRadius="5" Margin="5">
+                    <StackPanel Orientation="Vertical" HorizontalAlignment="Center" Margin="10">
+                        <TextBlock Text="📝 Слов" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <TextBlock x:Name="WordsCountText" Text="0" FontSize="24" FontWeight="Bold" 
+                                  Foreground="DarkGreen" HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Строки -->
+                <Border Grid.Column="2" Background="LightYellow" CornerRadius="5" Margin="5">
+                    <StackPanel Orientation="Vertical" HorizontalAlignment="Center" Margin="10">
+                        <TextBlock Text="📄 Строк" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <TextBlock x:Name="LinesCountText" Text="0" FontSize="24" FontWeight="Bold" 
+                                  Foreground="DarkOrange" HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Пробелы -->
+                <Border Grid.Column="3" Background="LightPink" CornerRadius="5" Margin="5">
+                    <StackPanel Orientation="Vertical" HorizontalAlignment="Center" Margin="10">
+                        <TextBlock Text="␣ Пробелов" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <TextBlock x:Name="SpacesCountText" Text="0" FontSize="24" FontWeight="Bold" 
+                                  Foreground="DarkRed" HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </GroupBox>
+
+        <!-- Детальная статистика -->
+        <GroupBox Grid.Row="3" Header="🔍 Детальная статистика" Margin="0,0,0,10">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <ItemsControl x:Name="DetailedStatsItemsControl">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Background="{Binding Color}" CornerRadius="3" Margin="2" Padding="5">
+                                <TextBlock Text="{Binding Text}" FontSize="11" TextWrapping="Wrap"/>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <WrapPanel Orientation="Horizontal"/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                </ItemsControl>
+            </ScrollViewer>
+        </GroupBox>
+
+        <!-- Кнопки управления -->
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="🧹 Очистить текст" Click="ClearButton_Click" 
+                   Background="LightCoral" Padding="15,8" FontWeight="Bold"
+                   Margin="0,0,10,0"/>
+            <Button Content="📋 Вставить текст" Click="PasteButton_Click" 
+                   Background="LightBlue" Padding="15,8" FontWeight="Bold"
+                   Margin="0,0,10,0"/>
+            <Button Content="🎲 Пример текста" Click="SampleTextButton_Click" 
+                   Background="LightGreen" Padding="15,8" FontWeight="Bold"/>
+        </StackPanel>
+    </Grid>
+</Window>

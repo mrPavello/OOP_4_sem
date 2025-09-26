@@ -1,0 +1,65 @@
+[
+  {
+    "FirstName": "Роман",
+    "LastName": "Савицкий",
+    "Patronymic": "Николаевич",
+    "Faculty": "ФИТ",
+    "Specialization": "ПИ",
+    "BirthDate": "12-03-2025",
+    "Course": "4",
+    "Group": "9",
+    "AverageScore": "8",
+    "Sex": "Мужской",
+    "Address": "г. Минск",
+    "Notes": "",
+    "TuitionFee": 3000,
+    "PlaceOfWork": {
+      "Company": "",
+      "Post": "",
+      "Experience": "",
+      "Salary": ""
+    }
+  },
+  {
+    "FirstName": "Алексей",
+    "LastName": "Крел",
+    "Patronymic": "Витальевич",
+    "Faculty": "ФИТ",
+    "Specialization": "ЦД",
+    "BirthDate": "28-02-2025",
+    "Course": "1",
+    "Group": "5",
+    "AverageScore": "7",
+    "Sex": "Мужской",
+    "Address": "г. Брест",
+    "Notes": "Льготник",
+    "TuitionFee": 0,
+    "PlaceOfWork": {
+      "Company": "",
+      "Post": "",
+      "Experience": "",
+      "Salary": ""
+    }
+  },
+  {
+    "FirstName": "Алина",
+    "LastName": "Фуш",
+    "Patronymic": "Александровна",
+    "Faculty": "ФИТ",
+    "Specialization": "ИСиТ",
+    "BirthDate": "08-04-2006",
+    "Course": "1",
+    "Group": "1",
+    "AverageScore": "8",
+    "Sex": "Женский",
+    "Address": "г. Столин",
+    "Notes": "льготник ЧАЭС",
+    "TuitionFee": 2800,
+    "PlaceOfWork": {
+      "Company": "",
+      "Post": "",
+      "Experience": "",
+      "Salary": ""
+    }
+  }
+]

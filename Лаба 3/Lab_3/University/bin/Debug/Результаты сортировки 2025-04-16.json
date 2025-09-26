@@ -1,0 +1,149 @@
+[
+  {
+    "FirstName": "Роман",
+    "LastName": "Савицкий",
+    "Patronymic": "Валериевич",
+    "Faculty": "ФИТ",
+    "Specialization": "ЦД",
+    "BirthDate": "19-08-2006",
+    "Course": "2",
+    "Group": "4",
+    "AverageScore": "7.0",
+    "Sex": "М",
+    "Address": "г. Минск",
+    "Notes": "",
+    "TuitionFee": 0,
+    "PlaceOfWork": {
+      "Company": "",
+      "Post": "",
+      "Experience": "",
+      "Salary": ""
+    }
+  },
+  {
+    "FirstName": "Ксения",
+    "LastName": "Лузай",
+    "Patronymic": "Валерьевна",
+    "Faculty": "ФИТ",
+    "Specialization": "ПИ",
+    "BirthDate": "31-01-2007",
+    "Course": "1",
+    "Group": "6",
+    "AverageScore": "6.8",
+    "Sex": "Ж",
+    "Address": "г. Орша",
+    "Notes": "",
+    "TuitionFee": 3500,
+    "PlaceOfWork": {
+      "Company": "",
+      "Post": "",
+      "Experience": "",
+      "Salary": ""
+    }
+  },
+  {
+    "FirstName": "Елесей",
+    "LastName": "Бернат",
+    "Patronymic": "Филипович",
+    "Faculty": "ФИТ",
+    "Specialization": "ПОИТ",
+    "BirthDate": "10-06-2004",
+    "Course": "3",
+    "Group": "4",
+    "AverageScore": "7.9",
+    "Sex": "М",
+    "Address": "г. Слуцк",
+    "Notes": "",
+    "TuitionFee": 0,
+    "PlaceOfWork": {
+      "Company": "",
+      "Post": "",
+      "Experience": "",
+      "Salary": ""
+    }
+  },
+  {
+    "FirstName": "Кирилл",
+    "LastName": "Кунцевич",
+    "Patronymic": "Витальевич",
+    "Faculty": "ФИТ",
+    "Specialization": "ИСиТ",
+    "BirthDate": "16-06-2004",
+    "Course": "3",
+    "Group": "1",
+    "AverageScore": "6.8",
+    "Sex": "М",
+    "Address": "г. Пинск",
+    "Notes": "",
+    "TuitionFee": 0,
+    "PlaceOfWork": {
+      "Company": "",
+      "Post": "",
+      "Experience": "",
+      "Salary": ""
+    }
+  },
+  {
+    "FirstName": "аа",
+    "LastName": "вв",
+    "Patronymic": "бб",
+    "Faculty": "ФИТ",
+    "Specialization": "ИСиТ",
+    "BirthDate": "01-01-2008",
+    "Course": "1",
+    "Group": "3",
+    "AverageScore": "",
+    "Sex": "М",
+    "Address": "аке",
+    "Notes": "",
+    "TuitionFee": 0,
+    "PlaceOfWork": {
+      "Company": "",
+      "Post": "",
+      "Experience": "",
+      "Salary": ""
+    }
+  },
+  {
+    "FirstName": "пппп",
+    "LastName": "рррр",
+    "Patronymic": "вввв",
+    "Faculty": "ФИТ",
+    "Specialization": "ЦД",
+    "BirthDate": "01-01-2008",
+    "Course": "3",
+    "Group": "4",
+    "AverageScore": "5.6",
+    "Sex": "М",
+    "Address": "прпг",
+    "Notes": "",
+    "TuitionFee": 0,
+    "PlaceOfWork": {
+      "Company": "",
+      "Post": "",
+      "Experience": "",
+      "Salary": ""
+    }
+  },
+  {
+    "FirstName": "пппп",
+    "LastName": "рррр",
+    "Patronymic": "вввв",
+    "Faculty": "ФИТ",
+    "Specialization": "ЦД",
+    "BirthDate": "01-01-2008",
+    "Course": "3",
+    "Group": "4",
+    "AverageScore": "5.6",
+    "Sex": "М",
+    "Address": "прпг",
+    "Notes": "",
+    "TuitionFee": 0,
+    "PlaceOfWork": {
+      "Company": "",
+      "Post": "",
+      "Experience": "",
+      "Salary": ""
+    }
+  }
+]

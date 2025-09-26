@@ -1,0 +1,136 @@
+﻿<Window x:Class="ForExams.Var3_2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ForExams"
+        mc:Ignorable="d"
+        Title="Var3_2" Height="700" Width="800">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Grid.Row="0" Text="🎚️ Слайдер с вычислением квадрата" 
+                   FontSize="24" FontWeight="Bold" Foreground="DarkBlue"
+                   HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+        <!-- Слайдер -->
+        <GroupBox Grid.Row="1" Header="Регулировка значения" Margin="0,0,0,20">
+            <StackPanel Orientation="Vertical" Margin="10">
+                <TextBlock Text="Перемещайте слайдер для изменения значения:" 
+                          FontSize="12" Foreground="Gray" Margin="0,0,0,10"/>
+
+                <Slider x:Name="ValueSlider" 
+                       Minimum="0" Maximum="100" Value="50"
+                       TickFrequency="5" TickPlacement="BottomRight"
+                       IsSnapToTickEnabled="True"
+                       ValueChanged="Slider_ValueChanged"
+                       AutoToolTipPlacement="TopLeft"
+                       AutoToolTipPrecision="2"
+                       Margin="0,0,0,10"/>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0" Text="0" FontSize="10" Foreground="Gray"/>
+                    <TextBlock Grid.Column="1" Text="Текущее значение" 
+                              HorizontalAlignment="Center" FontSize="10" Foreground="Gray"/>
+                    <TextBlock Grid.Column="2" Text="100" FontSize="10" Foreground="Gray"/>
+                </Grid>
+            </StackPanel>
+        </GroupBox>
+
+        <!-- Текущее значение слайдера -->
+        <GroupBox Grid.Row="2" Header="📊 Текущее значение слайдера" Margin="0,0,0,10">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBox Grid.Column="0" x:Name="CurrentValueTextBox" 
+                        TextChanged="CurrentValueTextBox_TextChanged"
+                        PreviewTextInput="NumberTextBox_PreviewTextInput"
+                        FontSize="16" Padding="10" Margin="5"
+                        TextAlignment="Center" IsReadOnly="False"
+                        ToolTip="Можно ввести значение вручную (0-100)"/>
+
+                <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="5">
+                    <Button Content="➖" Click="DecreaseButton_Click" 
+                           ToolTip="Уменьшить на 1" FontSize="12"
+                           Padding="8,4" Margin="2" Background="LightCoral"/>
+                    <Button Content="➕" Click="IncreaseButton_Click" 
+                           ToolTip="Увеличить на 1" FontSize="12"
+                           Padding="8,4" Margin="2" Background="LightGreen"/>
+                </StackPanel>
+            </Grid>
+        </GroupBox>
+
+        <!-- Квадрат значения -->
+        <GroupBox Grid.Row="3" Header="🧮 Квадрат значения" Margin="0,0,0,20">
+            <TextBox x:Name="SquaredValueTextBox" 
+                    FontSize="16" Padding="10" Margin="10"
+                    TextAlignment="Center" IsReadOnly="True"
+                    Background="LightYellow"
+                    ToolTip="Автоматически вычисляется квадрат значения"/>
+        </GroupBox>
+
+        <!-- Визуализация -->
+        <GroupBox Grid.Row="4" Header="📈 Визуализация" Margin="0,0,0,20">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- График значения -->
+                <Border Grid.Column="0" Background="LightCyan" CornerRadius="5" Margin="5">
+                    <StackPanel Orientation="Vertical" HorizontalAlignment="Center" Margin="10">
+                        <TextBlock Text="Значение" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <Border x:Name="ValueVisual" Width="50" Height="150" 
+                               Background="LightBlue" CornerRadius="3" Margin="0,10">
+                            <Border x:Name="ValueFill" Background="Blue" 
+                                   VerticalAlignment="Bottom" CornerRadius="3"
+                                   Height="0"/>
+                        </Border>
+                        <TextBlock x:Name="ValueText" Text="50" FontWeight="Bold"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- График квадрата -->
+                <Border Grid.Column="1" Background="LightGreen" CornerRadius="5" Margin="5">
+                    <StackPanel Orientation="Vertical" HorizontalAlignment="Center" Margin="10">
+                        <TextBlock Text="Квадрат" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <Border x:Name="SquareVisual" Width="50" Height="150" 
+                               Background="LightGreen" CornerRadius="3" Margin="0,10">
+                            <Border x:Name="SquareFill" Background="Green" 
+                                   VerticalAlignment="Bottom" CornerRadius="3"
+                                   Height="0"/>
+                        </Border>
+                        <TextBlock x:Name="SquareText" Text="2500" FontWeight="Bold"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </GroupBox>
+
+        <!-- Кнопки управления -->
+        <StackPanel Grid.Row="5" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="🎲 Случайное значение" Click="RandomButton_Click" 
+                   Background="LightBlue" Padding="15,8" FontWeight="Bold"
+                   Margin="0,0,10,0"/>
+            <Button Content="🧹 Сброс" Click="ResetButton_Click" 
+                   Background="LightCoral" Padding="15,8" FontWeight="Bold"/>
+        </StackPanel>
+    </Grid>
+</Window>

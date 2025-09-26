@@ -1,0 +1,13 @@
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\bin\Debug\TextCalculator.exe.config
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\bin\Debug\TextCalculator.exe
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\bin\Debug\TextCalculator.pdb
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\obj\Debug\TextCalculator.csproj.AssemblyReference.cache
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\obj\Debug\TextCalculator.TextCalculator.resources
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\obj\Debug\TextCalculator.Properties.Resources.resources
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\obj\Debug\TextCalculator.csproj.GenerateResource.cache
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\obj\Debug\TextCalculator.csproj.CoreCompileInputs.cache
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\obj\Debug\TextCalculator.exe
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\obj\Debug\TextCalculator.pdb
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\obj\Debug\TextCalculator.ReplaceSubstringForm.resources
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\obj\Debug\TextCalculator.DeleteSubstringsForm.resources
+E:\4 семестр\ООТПиСП\Лаба 1\Lab_1\TextCalculator\obj\Debug\TextCalculator.GetSymbolByIndexForm.resources

@@ -1,0 +1,65 @@
+[
+  {
+    "FirstName": "Ксения",
+    "LastName": "Лузай",
+    "Patronymic": "Александровна",
+    "Faculty": "ФИТ",
+    "Specialization": "ЦД",
+    "BirthDate": "28-01-2004",
+    "Course": "4",
+    "Group": "6",
+    "AverageScore": "7.9",
+    "Sex": "Ж",
+    "Address": "г. Брест",
+    "Notes": "",
+    "TuitionFee": 3000,
+    "PlaceOfWork": {
+      "Company": "iTechArt",
+      "Post": "нет",
+      "Experience": "1",
+      "Salary": "2300"
+    }
+  },
+  {
+    "FirstName": "Роман",
+    "LastName": "Савицкий",
+    "Patronymic": "Андреевич",
+    "Faculty": "ФИТ",
+    "Specialization": "ИСиТ",
+    "BirthDate": "02-03-2006",
+    "Course": "2",
+    "Group": "1",
+    "AverageScore": "6.8",
+    "Sex": "М",
+    "Address": "г. Мозырь",
+    "Notes": "",
+    "TuitionFee": 0,
+    "PlaceOfWork": {
+      "Company": "",
+      "Post": "",
+      "Experience": "",
+      "Salary": ""
+    }
+  },
+  {
+    "FirstName": "Григорий",
+    "LastName": "Погосян",
+    "Patronymic": "Витальевич",
+    "Faculty": "ФИТ",
+    "Specialization": "ИСиТ",
+    "BirthDate": "13-06-2007",
+    "Course": "2",
+    "Group": "1",
+    "AverageScore": "7.9",
+    "Sex": "М",
+    "Address": "г. Слоним",
+    "Notes": "",
+    "TuitionFee": 0,
+    "PlaceOfWork": {
+      "Company": "",
+      "Post": "",
+      "Experience": "",
+      "Salary": ""
+    }
+  }
+]
